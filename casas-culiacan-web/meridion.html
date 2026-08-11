@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Casas Culiacán Inmobiliaria | Meridion</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <main class="tour-layout">
+
+    <section class="tour-info">
+      <a href="casas-disponibles.html" class="back-link" style="margin-bottom:2rem;">&larr; Casas disponibles</a>
+      <p class="eyebrow">MERIDION</p>
+      <h1 class="heading-xl">VIVE LA<br />EXPERIENCIA</h1>
+
+      <div class="tour-buttons">
+        <!-- Botón "COMENZAR": el link del recorrido virtual se toma automáticamente
+             de SITE_CONFIG.houses (id: "meridion") en js/config.js -->
+        <a href="#" class="btn-start" data-house-id="meridion">COMENZAR</a>
+
+        <!-- Botón "CONTÁCTANOS": manda al formulario de "Agenda tu cita",
+             donde el usuario llena sus datos y esos datos se envían por
+             WhatsApp (ver js/form.js y SITE_CONFIG.whatsapp en config.js) -->
+        <a href="agenda-tu-cita.html" class="btn-contact-outline">CONTÁCTANOS</a>
+      </div>
+    </section>
+
+    <section class="tour-visual">
+      <!-- =========== IMAGEN DE FONDO: reemplaza images/general/tour-bg.jpg =========== -->
+      <img class="tour-visual__bg" src="images/general/tour-bg.jpg" alt="" />
+      <div class="tour-visual__house">
+        <!-- =========== IMAGEN DE LA CASA: reemplaza images/casas/casa-meridion.jpg =========== -->
+        <img src="images/casas/casa-meridion.jpg" alt="Fachada casa Meridion" />
+      </div>
+    </section>
+
+  </main>
+
+  <script src="js/config.js"></script>
+  <script src="js/houses.js"></script>
+</body>
+</html>
